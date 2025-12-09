@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitation Form</title>
+  </head>
+  <body>
+    <h1>فرم دعوت‌نامه</h1>
+    <form>
+      <fieldset>
+        <legend>اطلاعات مهمان</legend>
+        <label for="name">نام و نام خانوادگی</label>
+        <br/>
+        <input type="text" id="name" name="نام و نام خانوادگی" required />
+        <br/>
+        <label for="email">ایمیل</label>
+        <br/>
+        <input type="email" name="ایمیل" id="email" required>
+        <br/>
+        <input type="radio" id="male" name="male" value="male">
+        <label for="male">آقا</label>
+        <input type="radio" id="female" name="female" value="female">
+        <label for="female">خانم</label>
+        <br/>
+        <label for="attendant">تعداد همراه</label>
+        <select id="attendant">
+          <option value="0">۰</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+        </select>
+        <br/>
+        <button type="submit" id="submit">ثبت</button>
+        <button type="reset" id="reset">باز نشانی</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
